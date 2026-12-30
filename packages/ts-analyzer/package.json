@@ -28,7 +28,7 @@
     "dependencies": {
         "@iarna/toml": "^2.2.5",
         "@modelcontextprotocol/sdk": "^1.32.3",
-        "typescript": "^7.0.2"
+        "typescript": "^7.1.2"
     },
     "devDependencies": {
         "@types/node": "^26.6.12",
